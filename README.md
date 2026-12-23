@@ -15,7 +15,9 @@ persistence are tested independently of the interface.
 
 **Status:** active rebuild, currently Phase 3. Client and quote screens run against real services
 in the UI tests, but the normal launcher does not yet register them in its sidebar. It opens
-first-run setup, sign-in and the shell. See [Limitations and roadmap](#limitations-and-roadmap).
+first-run setup, sign-in and the shell. See [Limitations and roadmap](#limitations-and-roadmap)
+and [docs/architecture.md](docs/architecture.md), which shows the layers and what the launcher
+still needs before the client and quote screens appear in it.
 
 ![Quote editor with drilling, pump and plumbing costs](docs/screenshots/quote-editor.png)
 
